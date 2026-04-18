@@ -4,6 +4,8 @@ Use this workflow to run Claude Code GitHub Actions with Z.ai GLM models.
 
 This setup is intended for the GLM coding plan rather than a normal usage-based API setup. The practical reason is cost control: the coding plan gives fixed pricing with a defined quota, which can be easier to reason about than per-token API billing.
 
+If you want to try the GLM coding plan, you can use this referral link: https://z.ai/subscribe?ic=1NYDIDBPNE
+
 ## What This Repo Does
 
 The workflow in [.github/workflows/glm.yml](.github/workflows/glm.yml) listens for `@claude` mentions on:
